@@ -1,12 +1,12 @@
 # Progreso de Jose Luis en A2JL
 
-Actualizado: 2026-11-29 23:59 · app v1.0.13
+Actualizado: 2026-11-30 00:00 · app v1.0.13
 
 - Preguntas vistas: **46** de 4176
 - Respuestas: 16 aciertos, 32 fallos (**33%** de acierto)
 - Dominio (última respuesta correcta): **0%**
-- Racha: 1 días seguidos · días de estudio: 3
-- Tests hechos: 49
+- Racha: 0 días seguidos · días de estudio: 3
+- Tests hechos: 50
 
 ## Acierto por ley
 
@@ -23,6 +23,7 @@ Actualizado: 2026-11-29 23:59 · app v1.0.13
 
 | Fecha | Test | Aciertos | Fallos | Nota |
 |---|---|---:|---:|---:|
+| 2026-11-30 00:00 | INAP · Administrativo AGE · Promoción interna · OEP 2021-2024 | 0/93 | 0 | 0.00 |
 | 2026-11-28 19:34 | Tablas · CE, L39 | 1/14 | 3 | 0.00 |
 | 2026-11-26 08:51 | Tablas · CE, L39 | 1/34 | 3 | 0.00 |
 | 2026-11-25 16:04 | Tablas · CE, L39 | 1/10 | 9 | 0.00 |
@@ -52,4 +53,3 @@ Actualizado: 2026-11-29 23:59 · app v1.0.13
 | 2026-11-23 16:17 | Tablas · LOPD | 0/10 | 0 | 0.00 |
 | 2026-11-22 20:27 | Tablas · Transp. | 0/10 | 0 | 0.00 |
 | 2026-11-22 20:15 | Tablas · Transp. | 0/10 | 0 | 0.00 |
-| 2026-11-22 19:21 | Tablas · CE | 0/20 | 0 | 0.00 |
