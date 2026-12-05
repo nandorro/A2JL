@@ -716,5 +716,57 @@
   "23": 0.0,
   "19": 1.5
  },
- "reparto_personal_base": "Administrativo AGE · Estabilización · OEP 2017-2018"
+ "reparto_personal_base": "Administrativo AGE · Estabilización · OEP 2017-2018",
+ "pendiente": {
+  "titulo": "Tablas · Ofimática",
+  "ids": [
+   "bbee0d8120c2",
+   "efbdcd7ac57a",
+   "e0d7b1345f66",
+   "5a639633dbc9",
+   "00d0873264eb",
+   "b9dc84ffbe29",
+   "290bbf9aeb91",
+   "f37b804e62bc",
+   "b471605bd273",
+   "d007a8590729",
+   "e0fb700af544",
+   "0ac9f632505e",
+   "4bed23549bfb",
+   "a9e068831ab9",
+   "ee52fbfcb6f6",
+   "4277665de39c",
+   "2e028316b534",
+   "7a0e28ffef29",
+   "4230773c0833",
+   "79e770a782e9"
+  ],
+  "resp": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "i": 5,
+  "examen": true,
+  "minutos": null,
+  "seg": 19,
+  "f": "2026-12-05 11:09"
+ }
 }
