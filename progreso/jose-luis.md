@@ -1,28 +1,30 @@
 # Progreso de Jose Luis en A2JL
 
-Actualizado: 2026-12-10 13:43 · app v1.0.19
+Actualizado: 2026-12-10 13:44 · app v1.0.19
 
-- Preguntas vistas: **46** de 5056
-- Respuestas: 16 aciertos, 32 fallos (**33%** de acierto)
+- Preguntas vistas: **50** de 5056
+- Respuestas: 17 aciertos, 35 fallos (**33%** de acierto)
 - Dominio (última respuesta correcta): **0%**
-- Racha: 0 días seguidos · días de estudio: 3
-- Tests hechos: 50
+- Racha: 1 días seguidos · días de estudio: 4
+- Tests hechos: 51
 
 ## Acierto por ley
 
 | Ley | Vistas | Acierto |
 |---|---:|---:|
-| Constitución Española | 19/487 | 24% |
-| Ley 39/2015 Procedimiento Administrativo Común | 14/443 | 29% |
+| Constitución Española | 20/487 | 23% |
+| Ley 39/2015 Procedimiento Administrativo Común | 15/443 | 27% |
 | Ley 40/2015 Régimen Jurídico del Sector Público | 2/186 | 50% |
 | Ley 47/2003 General Presupuestaria | 1/319 | 0% |
 | LO 3/2018 Protección de Datos | 1/62 | 0% |
+| Otras materias (exámenes oficiales) | 2/437 | 50% |
 | Psicotécnicos (exámenes INAP) | 9/191 | 67% |
 
 ## Últimos tests
 
 | Fecha | Test | Aciertos | Fallos | Nota |
 |---|---|---:|---:|---:|
+| 2026-12-10 13:44 | Práctica · GACE · Convocatoria 2025 | 1/4 | 3 | 0.00 |
 | 2026-11-30 00:00 | INAP · Administrativo AGE · Promoción interna · OEP 2021-2024 | 0/93 | 0 | 0.00 |
 | 2026-11-28 19:34 | Tablas · CE, L39 | 1/14 | 3 | 0.00 |
 | 2026-11-26 08:51 | Tablas · CE, L39 | 1/34 | 3 | 0.00 |
@@ -52,4 +54,3 @@ Actualizado: 2026-12-10 13:43 · app v1.0.19
 | 2026-11-23 16:22 | Tablas · LOPD | 0/10 | 0 | 0.00 |
 | 2026-11-23 16:17 | Tablas · LOPD | 0/10 | 0 | 0.00 |
 | 2026-11-22 20:27 | Tablas · Transp. | 0/10 | 0 | 0.00 |
-| 2026-11-22 20:15 | Tablas · Transp. | 0/10 | 0 | 0.00 |
