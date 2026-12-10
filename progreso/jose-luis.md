@@ -1,8 +1,8 @@
 # Progreso de Jose Luis en A2JL
 
-Actualizado: 2026-12-10 13:41 · app v1.0.16
+Actualizado: 2026-12-10 13:43 · app v1.0.19
 
-- Preguntas vistas: **46** de 4176
+- Preguntas vistas: **46** de 5056
 - Respuestas: 16 aciertos, 32 fallos (**33%** de acierto)
 - Dominio (última respuesta correcta): **0%**
 - Racha: 0 días seguidos · días de estudio: 3
@@ -12,11 +12,11 @@ Actualizado: 2026-12-10 13:41 · app v1.0.16
 
 | Ley | Vistas | Acierto |
 |---|---:|---:|
-| Constitución Española | 19/386 | 24% |
-| Ley 39/2015 Procedimiento Administrativo Común | 14/398 | 29% |
-| Ley 40/2015 Régimen Jurídico del Sector Público | 2/157 | 50% |
-| Ley 47/2003 General Presupuestaria | 1/229 | 0% |
-| LO 3/2018 Protección de Datos | 1/51 | 0% |
+| Constitución Española | 19/487 | 24% |
+| Ley 39/2015 Procedimiento Administrativo Común | 14/443 | 29% |
+| Ley 40/2015 Régimen Jurídico del Sector Público | 2/186 | 50% |
+| Ley 47/2003 General Presupuestaria | 1/319 | 0% |
+| LO 3/2018 Protección de Datos | 1/62 | 0% |
 | Psicotécnicos (exámenes INAP) | 9/191 | 67% |
 
 ## Últimos tests
