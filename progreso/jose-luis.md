@@ -1,6 +1,6 @@
 # Progreso de Jose Luis en A2JL
 
-Actualizado: 2026-12-10 22:23 · app v1.0.20
+Actualizado: 2026-12-11 11:13 · app v1.0.20
 
 - Preguntas vistas: **60** de 5056
 - Respuestas: 18 aciertos, 44 fallos (**29%** de acierto)
