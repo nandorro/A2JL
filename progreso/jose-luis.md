@@ -3,16 +3,16 @@
 Actualizado: 2026-12-11 14:29 · app v1.0.21
 
 - Preguntas vistas: **60** de 5056
-- Respuestas: 18 aciertos, 44 fallos (**29%** de acierto)
+- Respuestas: 20 aciertos, 47 fallos (**30%** de acierto)
 - Dominio (última respuesta correcta): **0%**
-- Racha: 1 días seguidos · días de estudio: 4
-- Tests hechos: 54
+- Racha: 2 días seguidos · días de estudio: 5
+- Tests hechos: 55
 
 ## Acierto por ley
 
 | Ley | Vistas | Acierto |
 |---|---:|---:|
-| Constitución Española | 30/487 | 19% |
+| Constitución Española | 30/487 | 22% |
 | Ley 39/2015 Procedimiento Administrativo Común | 15/443 | 27% |
 | Ley 40/2015 Régimen Jurídico del Sector Público | 2/186 | 50% |
 | Ley 47/2003 General Presupuestaria | 1/319 | 0% |
@@ -24,6 +24,7 @@ Actualizado: 2026-12-11 14:29 · app v1.0.21
 
 | Fecha | Test | Aciertos | Fallos | Nota |
 |---|---|---:|---:|---:|
+| 2026-12-11 14:29 | Práctica · GACE · Convocatoria 2025 | 2/5 | 3 | 2.00 |
 | 2026-12-10 22:23 | Práctica · GACE · Convocatoria 2025 | 0/5 | 0 | 0.00 |
 | 2026-12-10 14:35 | Práctica · GACE · Convocatoria 2025 | 1/6 | 5 | 0.00 |
 | 2026-12-10 14:31 | Práctica · GACE · Convocatoria 2018 | 0/4 | 4 | 0.00 |
@@ -53,4 +54,3 @@ Actualizado: 2026-12-11 14:29 · app v1.0.21
 | 2026-11-23 17:54 | RD 33/1986 Régimen Disciplinario | 0/2 | 0 | 0.00 |
 | 2026-11-23 16:50 | Tablas · LGP, LOPD | 0/10 | 0 | 0.00 |
 | 2026-11-23 16:48 | Tablas · LOPD | 0/10 | 0 | 0.00 |
-| 2026-11-23 16:40 | Tablas · LOPD, LJCA | 0/10 | 0 | 0.00 |
