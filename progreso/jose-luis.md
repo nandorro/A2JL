@@ -1,18 +1,18 @@
 # Progreso de Jose Luis en A2JL
 
-Actualizado: 2026-12-11 14:51 · app v1.0.22
+Actualizado: 2026-12-11 14:52 · app v1.0.22
 
 - Preguntas vistas: **60** de 5056
-- Respuestas: 20 aciertos, 47 fallos (**30%** de acierto)
+- Respuestas: 20 aciertos, 52 fallos (**28%** de acierto)
 - Dominio (última respuesta correcta): **0%**
 - Racha: 2 días seguidos · días de estudio: 5
-- Tests hechos: 55
+- Tests hechos: 56
 
 ## Acierto por ley
 
 | Ley | Vistas | Acierto |
 |---|---:|---:|
-| Constitución Española | 30/487 | 22% |
+| Constitución Española | 30/487 | 19% |
 | Ley 39/2015 Procedimiento Administrativo Común | 15/443 | 27% |
 | Ley 40/2015 Régimen Jurídico del Sector Público | 2/186 | 50% |
 | Ley 47/2003 General Presupuestaria | 1/319 | 0% |
@@ -24,6 +24,7 @@ Actualizado: 2026-12-11 14:51 · app v1.0.22
 
 | Fecha | Test | Aciertos | Fallos | Nota |
 |---|---|---:|---:|---:|
+| 2026-12-11 14:52 | Práctica · GACE · Convocatoria 2025 | 0/5 | 5 | 0.00 |
 | 2026-12-11 14:29 | Práctica · GACE · Convocatoria 2025 | 2/5 | 3 | 2.00 |
 | 2026-12-10 22:23 | Práctica · GACE · Convocatoria 2025 | 0/5 | 0 | 0.00 |
 | 2026-12-10 14:35 | Práctica · GACE · Convocatoria 2025 | 1/6 | 5 | 0.00 |
@@ -53,4 +54,3 @@ Actualizado: 2026-12-11 14:51 · app v1.0.22
 | 2026-11-23 18:19 | Tablas · LOPD | 0/4 | 0 | 0.00 |
 | 2026-11-23 17:54 | RD 33/1986 Régimen Disciplinario | 0/2 | 0 | 0.00 |
 | 2026-11-23 16:50 | Tablas · LGP, LOPD | 0/10 | 0 | 0.00 |
-| 2026-11-23 16:48 | Tablas · LOPD | 0/10 | 0 | 0.00 |
