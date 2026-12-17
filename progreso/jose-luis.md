@@ -1,11 +1,11 @@
 # Progreso de Jose Luis en A2JL
 
-Actualizado: 2026-12-12 13:32 · app v1.0.22
+Actualizado: 2026-12-17 12:22 · app v1.0.22
 
 - Preguntas vistas: **65** de 5056
 - Respuestas: 21 aciertos, 56 fallos (**27%** de acierto)
 - Dominio (última respuesta correcta): **0%**
-- Racha: 3 días seguidos · días de estudio: 6
+- Racha: 0 días seguidos · días de estudio: 6
 - Tests hechos: 57
 
 ## Acierto por ley
