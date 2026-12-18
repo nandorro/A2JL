@@ -13,7 +13,7 @@
  ],
  "nombre": "Nando",
  "pendiente": {
-  "titulo": "GACE · Convocatoria 2025",
+  "titulo": "Práctica · GACE · Convocatoria 2025",
   "ids": [
    "4e99c48eea4f",
    "aabd9838adac",
@@ -121,7 +121,7 @@
    "d9b2d1641aa5"
   ],
   "resp": [
-   null,
+   0,
    null,
    null,
    null,
@@ -226,10 +226,10 @@
    null,
    null
   ],
-  "i": 0,
+  "i": 1,
   "examen": true,
-  "minutos": 104,
-  "seg": 22,
+  "minutos": null,
+  "seg": 24,
   "f": "2026-12-10 11:47"
  }
 }
