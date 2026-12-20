@@ -1,11 +1,11 @@
 # Progreso de Nando en A2JL
 
-Actualizado: 2026-12-18 16:55 · app v1.0.23
+Actualizado: 2026-12-20 21:15 · app v1.0.23
 
-- Preguntas vistas: **1** de 5056
-- Respuestas: 1 aciertos, 0 fallos (**100%** de acierto)
+- Preguntas vistas: **3** de 5056
+- Respuestas: 2 aciertos, 1 fallos (**67%** de acierto)
 - Dominio (última respuesta correcta): **0%**
-- Racha: 0 días seguidos · días de estudio: 1
+- Racha: 0 días seguidos · días de estudio: 2
 - Tests hechos: 0
 
 ## Acierto por ley
@@ -13,6 +13,8 @@ Actualizado: 2026-12-18 16:55 · app v1.0.23
 | Ley | Vistas | Acierto |
 |---|---:|---:|
 | Constitución Española | 1/487 | 100% |
+| TREBEP (RDL 5/2015) | 1/332 | 100% |
+| Ley 9/2017 Contratos del Sector Público | 1/661 | 0% |
 
 ## Últimos tests
 
